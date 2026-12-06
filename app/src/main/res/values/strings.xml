@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">My Restaurant RecyclerView</string>
+
+    <!-- Halaman daftar -->
+    <string name="title_restaurant_list">Daftar Restoran</string>
+
+    <!-- Halaman detail -->
+    <string name="title_restaurant_detail">Detail Restoran</string>
+    <string name="label_location">Lokasi</string>
+    <string name="label_rating">Rating</string>
+    <string name="label_description">Deskripsi</string>
+
+    <!-- Aksesibilitas -->
+    <string name="desc_restaurant_photo">Foto restoran</string>
+</resources>
